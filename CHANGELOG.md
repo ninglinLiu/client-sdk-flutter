@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 2.16.1
+
+### Patch Changes
+
+- Wait for the selected data channel to open before sending packets and prevent an in-flight offer from being signaled after its transport is disposed. - [#1372](https://github.com/livekit/client-sdk-flutter/pull/1372) ([@xianshijing-lk](https://github.com/xianshijing-lk))
+
 ## 2.16.0
 
 ### Minor Changes
